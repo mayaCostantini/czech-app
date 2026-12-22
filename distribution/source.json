@@ -1,0 +1,32 @@
+{
+  "name": "CzechApp",
+  "subtitle": "Czech language learning",
+  "description": "CzechApp distribution source.",
+  "apps": [
+    {
+      "name": "CzechApp",
+      "bundleIdentifier": "com.mayacostantini.CzechApp",
+      "developerName": "Maya Costantini",
+      "subtitle": "Learn Czech",
+      "localizedDescription": "CzechApp for learning Czech.",
+      "iconURL": "REPLACE_WITH_PUBLIC_ICON_URL",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "localizedDescription": "Initial release.",
+          "downloadURL": "REPLACE_WITH_PUBLIC_IPA_URL",
+          "size": 102139,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
